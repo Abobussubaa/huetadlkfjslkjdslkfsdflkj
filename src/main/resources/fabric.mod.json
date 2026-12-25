@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "xpglow",
+  "version": "${version}",
+  "name": "XP Glow",
+  "description": "Client-side restyle of experience orbs, XP pickup and enchanting.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.xpglow.XpGlowClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
